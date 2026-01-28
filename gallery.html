@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Serenity Resort & Spa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            padding: 2rem 0;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+            height: 250px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">skibidi</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar">☰</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="gallery.html" class="active" style="color: var(--secondary-color);">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" style="height: 50vh; background-image: url('https://us-fbcloud.net/picpost/data/170/170846-qghko8-2.n.jpg');">
+        <div class="hero-content">
+            <h1>Gallery</h1>
+            <p>A glimpse into paradise.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://img-ha.mthcdn.com/yFuZKPAobHSyKKHfC_HEt1dWu9I=/travel.mthai.com/app/uploads/2018/02/76af5527.jpg" alt="Resort View">
+            </div>
+            <div class="gallery-item">
+                <img src="https://www.press.in.th/wp-content/uploads/2016/05/jasmine-inn-800x532.jpg" alt="Deluxe Room">
+            </div>
+            <div class="gallery-item">
+                <img src="https://gomo.tel/wp-content/uploads/2025/01/rose-town-hotel-pinklao-15-740x560.jpg" alt="Spa Center">
+            </div>
+            <div class="gallery-item">
+                <img src="https://thematter.co/wp-content/uploads/2016/06/%E0%B8%A1%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B9%E0%B8%94.jpg" alt="Spa Center">
+            </div>
+            <div class="gallery-item">
+                <img src="https://gomo.tel/wp-content/uploads/2025/05/best-hotel-88-phetchaburi6-740x560.jpg" alt="Spa Center">
+            </div>
+            <div class="gallery-item">
+                <img src="https://s.isanook.com/jp/0/ud/1/5961/love-hotel-1.jpg?ip/resize/w728/q80/jpg" alt="Spa Center">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>SERENITY</h3>
+                <p>Resort & Spa</p>
+                <p>123 Paradise Road, Tropical Island</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul style="line-height: 2;">
+                    <li><a href="rooms.html">Accommodations</a></li>
+                    <li><a href="facilities.html">Spa & Wellness</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Connect</h3>
+                <p>Email: info@serenityresort.com</p>
+                <p>Phone: +1 234 567 890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Serenity Resort & Spa. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

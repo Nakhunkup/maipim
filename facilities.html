@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities | Serenity Resort & Spa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .facility-section {
+            padding: 5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .facility-section:last-child {
+            border-bottom: none;
+        }
+
+        .facility-content {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+
+        .facility-content.reverse {
+            flex-direction: row-reverse;
+        }
+
+        @media (max-width: 768px) {
+
+            .facility-content,
+            .facility-content.reverse {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">skibidi</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar">☰</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="facilities.html" class="active" style="color: var(--secondary-color);">Facilities</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" style="height: 60vh; background-image: url('https://www.jeab.com/wp-content/uploads/2020/10/The-Haunting-of-hill-house.jpg');">
+        <div class="hero-content">
+            <h1>World-Class Facilities</h1>
+            <p>Rejuvenate your body and soul.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Spa -->
+        <section class="facility-section">
+            <div class="facility-content">
+                <div style="flex: 1;">
+                    <img src="https://images.trvl-media.com/lodging/13000000/12860000/12856600/12856590/09f64206.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill" alt="Spa"
+                        style="width: 100%; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div style="flex: 1;">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">การนวดสปา</h2>
+                    <p style="margin-bottom: 1.5rem;">Embark on a journey of relaxation with our holistic spa
+                        treatments. Our expert therapists use only the finest organic products to restore your natural
+                        balance.</p>
+                    <ul style="margin-bottom: 2rem; list-style: circle; padding-left: 1.5rem; line-height: 2;">
+                        <li>Traditional Thai Massage</li>
+                        <li>Aromatherapy</li>
+                        <li>Facial Treatments</li>
+                        <li>Herbal Steam Room</li>
+                    </ul>
+                    <a href="contact.html" class="btn">Book Treatment</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dining -->
+        <section class="facility-section">
+            <div class="facility-content reverse">
+                <div style="flex: 1;">
+                    <!-- Placeholder for Dining -->
+                    <div>
+                        <img src="https://files.mastodon.social/media_attachments/files/112/992/120/026/536/516/original/4b8dd0297a439b86.jpeg" alt="หนุ่มล่ำ"
+                        style="width: 100%; height: 350px; background-color: #e0e0e0; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #555;">
+                        </div>
+                </div>
+                <div style="flex: 1;">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">พริตตี้</h2>
+                    <p style="margin-bottom: 1.5rem;">Savor the flavors of the world at our signature restaurants. From
+                        fresh seafood to authentic local cuisine, our chefs create culinary masterpieces using locally
+                        sourced ingredients.</p>
+                    <p><strong>Open Daily:</strong> 7:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pool -->
+        <section class="facility-section">
+            <div class="facility-content">
+                <div style="flex: 1;">
+                    <!-- Placeholder for Pool -->
+                    <div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF2utmie3pFgnjYK53DCcW7jUXwHjSmWauBw&s" alt="คน"
+                        style="width: 100%; height: 350px; background-color: #e0e0e0; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #555;">
+                        </div>
+                </div>
+                <div style="flex: 1;">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">พนักงาน ของเรา</h2>
+                    <p style="margin-bottom: 1.5rem;">Immerse yourself in our stunning infinity pool overlooking the
+                        ocean. Enjoy a refreshing cocktail from the swim-up bar while watching the sunset.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>SERENITY</h3>
+                <p>Resort & Spa</p>
+                <p>123 Paradise Road, Tropical Island</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul style="line-height: 2;">
+                    <li><a href="rooms.html">Accommodations</a></li>
+                    <li><a href="facilities.html">Spa & Wellness</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Connect</h3>
+                <p>Email: info@serenityresort.com</p>
+                <p>Phone: +1 234 567 890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Serenity Resort & Spa. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
